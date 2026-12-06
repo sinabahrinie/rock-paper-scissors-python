@@ -1,54 +1,44 @@
-rock='''      __
-                            |  |
-                       /|   |  |   |\
-                      | |   |  |   | |
-                      | |          | |
-                      |              |
-                   |                   |
-                   |                   |
-                   |                   |
-                    |\               /|
-                    | |      __     | |
-                    | |     |  |    | |
-                      |     |  |    |
-                            |  |'''
+# Rock Paper Scissors Game
+
+A simple command-line Rock Paper Scissors game developed using Python.
+
+## About the Project
+
+This project allows users to play Rock Paper Scissors against the computer. The computer randomly selects one of the three options, and the program determines the winner based on the game rules.
+
+## Features
+
+- Play against the computer.
+- Random computer selection using Python's `random` module.
+- ASCII art graphics for Rock, Paper, and Scissors.
+- Input validation for invalid numbers.
+- Winner and draw detection.
+
+## How to Run
+
+1. Make sure Python is installed on your computer.
+2. Clone this repository or download the source code.
+3. Run the following command:
 
 
-paper='''
-          __________
-         |DAILY NEWS|
-         |&&& ======|
-         |=== ======|
-         |=== == %%$|
-         |[_] ======|
-         |=== ===!##|
-         |__________|
-'''
+## Technologies Used
 
+- Python
+- Random Module
+- Conditional Statements
+- Lists
+- User Input
 
+## How to Play
 
-scissors='''  _       ,/'
-  (_).  ,/'
-   _  ::
-  (_)'  `\.
-           `\.
-           '''
-game_images=[rock,paper,scissors]
-user_choice=int(input("what do you choose? type 0 for Rock,1 for Paper,2 for Scissors:\n"))
-if user_choice>=0 and user_choice<=2:
-    print(game_images[user_choice])
-computer_choice=random.randint(0,2)
-print("computer chose:")
-print(game_images[computer_choice])
-if user_choice>=3 or user_choice<0:
-    print("You typed  an invalid number. You lose!")
-elif user_choice==0 and computer_choice==2:
-    print("You wins!")
-elif computer_choice==0 and user_choice==2:
-    print("You lose!")
-elif computer_choice > user_choice:
-    print("You lose!")
-elif user_choice > computer_choice:
-    print("You win!")
-elif user_choice == computer_choice:
-    print("It's a draw!")
+Choose one of the following options:
+
+- `0` - Rock
+- `1` - Paper
+- `2` - Scissors
+
+The computer will randomly choose an option, and the game will announce the winner.
+
+## Author
+
+Sina Bahrinie
